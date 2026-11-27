@@ -9,7 +9,10 @@ This independent portfolio project demonstrates how a Project Management Unit (P
 
 ## Dashboard preview
 
-![Logistics infrastructure MIS dashboard](assets/dashboard-preview.png)
+![Logistics infrastructure MIS dashboard](dashboard-preview.png)
+## Project register preview
+
+![Project register preview](project-register-preview.png)
 
 ## Project coverage
 
@@ -94,8 +97,8 @@ The workbook's `Sources` sheet contains the full source register. Selected offic
 ## Repository contents
 
 - `Logistics_Infra_Project_Tracker.xlsx` — working Excel MIS dashboard and supporting registers
-- `assets/dashboard-preview.png` — dashboard screenshot
-- `assets/project-register-preview.png` — project-register screenshot
+- `dashboard-preview.png` — dashboard screenshot
+- `project-register-preview.png` — project-register screenshot
 
 ## Tools
 
