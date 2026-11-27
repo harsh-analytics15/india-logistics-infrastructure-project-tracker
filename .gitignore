@@ -1,0 +1,14 @@
+# Microsoft Office temporary / lock files
+~$*
+*.tmp
+*.bak
+*.xlk
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / local environment
+.vscode/
+.idea/
